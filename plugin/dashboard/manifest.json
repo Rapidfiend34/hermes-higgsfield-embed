@@ -1,0 +1,15 @@
+{
+  "name": "higgsfield-embed",
+  "label": "Higgsfield",
+  "description": "Aplicación nativa de creación Higgsfield conectada mediante MCP en el panel central de Hermes.",
+  "icon": "Sparkles",
+  "version": "3.0.0",
+  "tab": {
+    "path": "/higgsfield",
+    "position": "after:plugins",
+    "hidden": false
+  },
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}
